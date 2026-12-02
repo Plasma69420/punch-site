@@ -6,44 +6,23 @@
 <link rel="icon" type="image/svg+xml" href="/img/mark.svg">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <title>Work — Punch</title>
-<meta name="description" content="Projects by Punch: StriveCheats, Velor, a media editing platform, and Larp Hub, a content platform for creators.">
-<meta name="theme-color" content="#0d0f14">
+<meta name="description" content="Projects by Punch: StriveCheats, Velor (video editing and websites) and Larp Hub, a content platform for creators.">
+<meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Work — Punch">
-<meta property="og:description" content="Projects by Punch: StriveCheats, Velor, a media editing platform, and Larp Hub, a content platform for creators.">
+<meta property="og:description" content="Projects by Punch: StriveCheats, Velor (video editing and websites) and Larp Hub, a content platform for creators.">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
-<style>
-.case{padding:24px;display:grid;gap:30px}
-.case .shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
-.cbody{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start;padding:0 8px 8px}
-.case h2{font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;margin:12px 0}
-.case .lead{color:var(--mute);font-size:1.08rem;max-width:48ch}
-.meta{border-top:1px solid var(--line)}
-.meta div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.92rem}
-.meta dt{color:var(--mute)}
-.meta dd{text-align:right;font-weight:500}
-.meta a{text-decoration:underline;text-underline-offset:3px}
-.incl2{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.incl2 div{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
-.incl2 b{display:block;font-weight:600}
-.incl2 p{color:var(--mute);font-size:.94rem;margin-top:4px}
-.soon{min-height:200px;display:flex;flex-direction:column;justify-content:flex-end;background:repeating-linear-gradient(135deg,var(--card),var(--card) 12px,var(--paper) 12px,var(--paper) 13px)}
-.soon h3{font-size:2rem;line-height:1;margin:10px 0 4px}
-.soon p{color:var(--mute)}
-@media(max-width:900px){.cbody{grid-template-columns:1fr;gap:24px}}
-@media(max-width:560px){.incl2{grid-template-columns:1fr}}
-</style>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="/"><img class="av" data-av src="https://cdn.discordapp.com/avatars/1495161901330464801/ce6d6024f799052199c8805ed01ec839.png?size=128" alt="">Punch</a>
     <nav class="links" aria-label="Main"><a href="/about">About</a><a href="/services">Projects</a><a href="/work" class="on" aria-current="page">Work</a><a href="/contact">Contact</a></nav>
-    <a class="btn dark" href="/contact">Get in touch</a>
+    <a class="btn solid" href="/contact">Get in touch</a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Mobile"><a href="/">Home</a><a href="/about">About</a><a href="/services">Projects</a><a href="/work" class="on">Work</a><a href="/contact">Contact</a></nav>
@@ -51,45 +30,42 @@
 <main>
   <div class="phead"><div class="wrap">
     <span class="mono">Work</span>
-    <h1 class="serif">Selected <em>work.</em></h1>
+    <h1>Selected <em>work.</em></h1>
     <p>StriveCheats, Velor and Larp Hub. More projects will be added here as they launch.</p>
   </div></div>
 
   <section>
     <div class="wrap rv">
-      <div class="case card">
-        <a class="shot" href="https://larphub.tech" target="_blank" rel="noopener"><img src="/img/work-larphub.jpg" alt="Larp Hub homepage" width="1280" height="800"></a>
-        <div class="cbody">
-          <div class="cmain">
-            <span class="mono dim">Case study / larphub.tech</span>
-            <h2 class="serif">Larp Hub</h2>
-            <p class="lead">A content platform that gives creators clips, photos and tools in one place, with simple plans and a members' dashboard.</p>
-          </div>
-          <dl class="meta">
-            <div><dt>Role</dt><dd>Design, build and growth</dd></div>
-            <div><dt>Type</dt><dd>Content platform / web app</dd></div>
-            <div><dt>Status</dt><dd>Live and growing</dd></div>
-            <div><dt>Link</dt><dd><a href="https://larphub.tech" target="_blank" rel="noopener">larphub.tech &#8599;</a></dd></div>
-          </dl>
+      <div class="cells c2">
+        <a class="cell" href="https://larphub.tech" target="_blank" rel="noopener"><img src="/img/work-larphub.jpg" alt="Larp Hub homepage" width="1280" height="800" style="width:100%;height:auto;border:1px solid var(--line)"></a>
+        <div class="cell">
+          <span class="mono">Case study / larphub.tech</span>
+          <h3>Larp Hub</h3>
+          <p>A content platform that gives creators clips, photos and tools in one place, with simple plans and a members' dashboard.</p>
+          <ul><li>Role: design, build and growth</li><li>Type: content platform / web app</li><li>Status: live and growing</li></ul>
+          <div class="row" style="margin-top:28px"><a class="btn" href="https://larphub.tech" target="_blank" rel="noopener">larphub.tech &#8599;</a></div>
         </div>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap grid3 rv">
-      <div class="card pad feat"><span class="mono n">StriveCheats</span><h3>Online store</h3><p>My store, run and kept up by me. Visit strivecheats.store to browse.</p><span class="mono dim" style="display:block;margin-top:18px"><a href="https://strivecheats.store" target="_blank" rel="noopener">strivecheats.store &#8599;</a></span></div>
-      <div class="card pad feat"><span class="mono n">Velor</span><h3>Video &amp; web</h3><p>Video editing, trailers, motion graphics and websites. Order through a ticket in the Discord.</p><span class="mono dim" style="display:block;margin-top:18px"><a href="https://discord.gg/getvelor" target="_blank" rel="noopener">discord.gg/getvelor &#8599;</a></span></div>
-      <div class="card pad feat"><span class="mono n">Larp Hub</span><h3>Creator platform</h3><p>Clips, photos, prompts and tools for creators, in one place.</p></div>
+    <div class="wrap rv">
+      <div class="sec-head"><span class="mono">More</span><div><h2>Also <em>running.</em></h2></div></div>
+      <div class="cells c3">
+        <a class="cell" href="https://strivecheats.store" target="_blank" rel="noopener"><span class="mono">StriveCheats</span><h3>Online store</h3><p>My store, run and kept up by me.</p><span class="go">strivecheats.store &#8599;</span></a>
+        <a class="cell" href="https://discord.gg/getvelor" target="_blank" rel="noopener"><span class="mono">Velor</span><h3>Video &amp; web</h3><p>Video editing, trailers, motion graphics and websites. Order through a ticket in the Discord.</p><span class="go">discord.gg/getvelor &#8599;</span></a>
+        <div class="cell"><span class="mono">Larp Hub</span><h3>Creator platform</h3><p>Clips, photos, prompts and tools for creators, in one place.</p></div>
+      </div>
     </div>
   </section>
 
   <section>
     <div class="wrap rv">
-      <div class="head"><h2 class="serif">Coming <em>soon.</em></h2><p>More projects will be added here as they launch.</p></div>
-      <div class="grid2">
-        <div class="card pad soon"><span class="mono dim">Coming soon</span><h3 class="serif">New project</h3><p>Currently in development.</p></div>
-        <div class="card pad soon"><span class="mono dim">Coming soon</span><h3 class="serif">New project</h3><p>Currently in development.</p></div>
+      <div class="sec-head"><span class="mono">Next</span><div><h2>Coming <em>soon.</em></h2></div></div>
+      <div class="cells c2">
+        <div class="cell" style="min-height:220px;display:flex;flex-direction:column;justify-content:flex-end"><span class="mono">In development</span><h3>New project</h3></div>
+        <div class="cell" style="min-height:220px;display:flex;flex-direction:column;justify-content:flex-end"><span class="mono">In development</span><h3>New project</h3></div>
       </div>
     </div>
   </section>
@@ -97,7 +73,7 @@
   <section>
     <div class="wrap rv">
       <div class="band">
-        <div><span class="mono">Get in touch</span><h2 class="serif">Want to <em>talk?</em></h2><p>Send me a message and I'll reply by email.</p></div>
+        <div><span class="mono">Get in touch</span><h2>Want to <em>talk?</em></h2><p>Send me a message and I'll reply by email.</p></div>
         <a class="btn" href="/contact">Get in touch &#8594;</a>
       </div>
     </div>
@@ -112,7 +88,7 @@
       </div>
       <div class="fcol"><h4>Pages</h4><a href="/">Home</a><a href="/about">About</a><a href="/services">Projects</a><a href="/work">Work</a><a href="/contact">Contact</a></div>
       <div class="fcol"><h4>Projects</h4><a href="https://strivecheats.store" target="_blank" rel="noopener">StriveCheats &#8599;</a><a href="https://discord.gg/getvelor" target="_blank" rel="noopener">Velor &#8599;</a><a href="https://larphub.tech" target="_blank" rel="noopener">Larp Hub &#8599;</a></div>
-      <div class="fcol"><h4>Info</h4><a href="/contact">Contact form</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+      <div class="fcol"><h4>Info</h4><a href="/contact">Contact form</a><a href="/services#faq">FAQ</a><a href="/privacy">Privacy</a></div>
     </div>
     <div class="fbot"><span>&copy; <span data-year>2026</span> Punch. All rights reserved.</span><span id="views" hidden><b id="vn">0</b> visits</span></div>
   </div>

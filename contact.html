@@ -7,37 +7,25 @@
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <title>Contact — Punch</title>
 <meta name="description" content="Get in touch with Punch about StriveCheats, Velor or Larp Hub.">
-<meta name="theme-color" content="#0d0f14">
+<meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact — Punch">
 <meta property="og:description" content="Get in touch with Punch about StriveCheats, Velor or Larp Hub.">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
-.contact{display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;align-items:start}
-.cside{display:grid;gap:28px;position:sticky;top:96px}
-.steps.one{grid-template-columns:1fr;gap:18px}
-.cform{padding:32px;display:grid;gap:24px}
-.cform label{display:block;font-size:.88rem;font-weight:500}
-.cform label>span{color:var(--warn)}
-.cform small{color:var(--mute);font-weight:400}
-.cform input:not([type=checkbox]),.cform select,.cform textarea{display:block;margin-top:7px;width:100%;font:inherit;font-weight:400;font-size:.95rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;outline:0;transition:border-color .15s,background .15s}
-.cform textarea{resize:vertical}
-.cform input:focus,.cform select:focus,.cform textarea:focus{border-color:var(--ink);background:var(--card)}
-.cform .bad{border-color:var(--warn)!important}
-.grid2f{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.cform .agree{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:#b9bcc6}
-.cform .agree input{accent-color:var(--ink);width:16px;height:16px;margin-top:4px}
-.ferr{color:var(--warn);font-size:.88rem;min-height:1.2em;margin:-10px 0}
+.contact{display:grid;grid-template-columns:.7fr 1.3fr;gap:0;border:1px solid var(--line)}
+.cside{padding:40px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:36px}
+.cform{padding:40px;display:grid;gap:26px}
+.grid2f{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cform .agree{display:flex;gap:12px;align-items:flex-start;font:400 .95rem var(--sans);letter-spacing:0;text-transform:none;color:var(--dim)}
+.cform .agree input{accent-color:var(--accent);width:16px;height:16px;margin-top:4px}
 .cform button{justify-self:start}
-.fdone{padding:20px;border-radius:16px;background:var(--soft)}
-.fdone b{display:block;font-weight:600}
-.fdone p{color:var(--mute);margin-top:6px;font-size:.94rem}
-@media(max-width:900px){.contact{grid-template-columns:1fr}.cside{position:static}}
-@media(max-width:560px){.grid2f{grid-template-columns:1fr}.cform{padding:20px}}
+@media(max-width:900px){.contact{grid-template-columns:1fr}.cside{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.grid2f{grid-template-columns:1fr}.cform,.cside{padding:26px}}
 </style>
 </head>
 <body>
@@ -45,7 +33,7 @@
   <div class="wrap">
     <a class="brand" href="/"><img class="av" data-av src="https://cdn.discordapp.com/avatars/1495161901330464801/ce6d6024f799052199c8805ed01ec839.png?size=128" alt="">Punch</a>
     <nav class="links" aria-label="Main"><a href="/about">About</a><a href="/services">Projects</a><a href="/work">Work</a><a href="/contact" class="on" aria-current="page">Contact</a></nav>
-    <a class="btn dark" href="/contact">Get in touch</a>
+    <a class="btn solid" href="/contact">Get in touch</a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Mobile"><a href="/">Home</a><a href="/about">About</a><a href="/services">Projects</a><a href="/work">Work</a><a href="/contact" class="on">Contact</a></nav>
@@ -53,54 +41,53 @@
 <main>
   <div class="phead"><div class="wrap">
     <span class="mono">Contact</span>
-    <h1 class="serif">Let's <em>talk.</em></h1>
+    <h1>Let's <em>talk.</em></h1>
     <p>Send me a message about StriveCheats, Velor, Larp Hub or anything else. I reply by email.</p>
   </div></div>
 
   <section>
-    <div class="wrap contact rv">
-      <aside class="cside">
-        <div class="card pad">
-          <span class="pill mono"><i></i>Form not connected yet</span>
-          <p style="margin-top:16px;color:var(--mute);font-size:.95rem">This form isn't connected yet, so nothing is sent from here. For Velor orders, use the Velor Discord.</p>
-        </div>
-        <div>
-          <span class="mono kicker">What happens next</span>
-          <div class="steps one">
-            <div class="step"><b>01</b><h3>I read your message</h3><p>Every message is read by me personally.</p></div>
-            <div class="step"><b>02</b><h3>I reply by email</h3><p>With questions, or next steps.</p></div>
+    <div class="wrap rv">
+      <div class="contact">
+        <aside class="cside">
+          <div>
+            <span class="tag"><i></i>Form not connected yet</span>
+            <p style="margin-top:20px;font-size:.95rem">This form isn't connected yet, so nothing is sent from here. For Velor orders, use the Velor Discord.</p>
           </div>
-        </div>
-        <div class="card pad">
-          <b style="display:block;margin-bottom:6px">Velor orders</b>
-          <p style="color:var(--mute);font-size:.94rem">Order through a ticket in the Velor Discord: <a href="https://discord.gg/getvelor" target="_blank" rel="noopener" style="text-decoration:underline">discord.gg/getvelor</a></p>
-        </div>
-      </aside>
+          <div>
+            <span class="mono" style="color:var(--accent);display:block;margin-bottom:16px">What happens next</span>
+            <p style="font-size:.95rem">01 — I read your message.<br>02 — I reply by email with questions or next steps.</p>
+          </div>
+          <div>
+            <span class="mono" style="color:var(--accent);display:block;margin-bottom:16px">Velor orders</span>
+            <p style="font-size:.95rem">Order through a ticket in the Velor Discord: <a href="https://discord.gg/getvelor" target="_blank" rel="noopener" style="color:var(--fg);text-decoration:underline">discord.gg/getvelor</a></p>
+          </div>
+        </aside>
 
-      <form class="card cform" id="cform" novalidate>
-        <div class="grid2f">
-          <label>Full name <span>*</span><input name="name" autocomplete="name" required></label>
-          <label>Email address <span>*</span><input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
-        </div>
-        <label>What is this about? <span>*</span>
-          <select name="topic" required>
-            <option value="">Choose one</option>
-            <option>StriveCheats</option>
-            <option>Velor</option>
-            <option>Larp Hub</option>
-            <option>Something else</option>
-          </select>
-        </label>
-        <label>Message <span>*</span><textarea name="message" rows="6" required placeholder="Tell me what you need"></textarea></label>
-        <label class="agree"><input type="checkbox" name="agree" required>I understand this form isn't connected yet and nothing is sent from it. <span>*</span></label>
+        <form class="cform" id="cform" novalidate>
+          <div class="grid2f">
+            <label class="field">Full name <span>*</span><input name="name" autocomplete="name" required></label>
+            <label class="field">Email address <span>*</span><input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+          </div>
+          <label class="field">What is this about? <span>*</span>
+            <select name="topic" required>
+              <option value="">Choose one</option>
+              <option>StriveCheats</option>
+              <option>Velor</option>
+              <option>Larp Hub</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label class="field">Message <span>*</span><textarea name="message" rows="6" required placeholder="Tell me what you need"></textarea></label>
+          <label class="agree"><input type="checkbox" name="agree" required>I understand this form isn't connected yet and nothing is sent from it. <span style="color:var(--accent)">*</span></label>
 
-        <p class="ferr" id="ferr" role="alert"></p>
-        <button class="btn dark" type="submit" id="send">Send message</button>
-        <div class="fdone" id="fdone" hidden>
-          <b>Thanks. The form isn't live yet.</b>
-          <p>Nothing was sent. For Velor orders, use the Velor Discord.</p>
-        </div>
-      </form>
+          <p class="ferr" id="ferr" role="alert"></p>
+          <button class="btn solid" type="submit" id="send">Send message</button>
+          <div class="fdone" id="fdone" hidden>
+            <b>Thanks. The form isn't live yet.</b>
+            <p>Nothing was sent. For Velor orders, use the Velor Discord.</p>
+          </div>
+        </form>
+      </div>
     </div>
   </section>
 </main>
@@ -128,7 +115,7 @@
     let first = null;
     form.querySelectorAll("[required]").forEach(f => {
       const ok = f.type === "checkbox" ? f.checked : f.type === "email" ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()) : !!f.value.trim();
-      (f.type === "checkbox" ? f.closest("label") : f).classList.toggle("bad", !ok);
+      (f.type === "checkbox" ? f.closest("label") : f.closest("label") || f).classList.toggle("bad", !ok);
       if (!ok && !first) first = f;
     });
     const err = document.getElementById("ferr");
@@ -137,7 +124,6 @@
     document.getElementById("send").hidden = true;
     document.getElementById("fdone").hidden = false;
   });
-  form.addEventListener("input", e => { const t = e.target; (t.type === "checkbox" ? t.closest("label") : t).classList.remove("bad"); });
 })();
 </script>
 </body>
