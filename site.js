@@ -17,7 +17,7 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 }), {threshold: .15});
 document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 3) * 80 + 'ms'; io.observe(el); });
 // anything above the fold shows straight away, even before the first scroll
-document.querySelectorAll('.s-hero .rv, .hero .rv').forEach(el => el.classList.add('in'));
+document.querySelectorAll('.s-hero .rv, .hero .rv, .l-hero .rv').forEach(el => el.classList.add('in'));
 
 function countUp(el) {
   const end = +el.dataset.count, pre = el.dataset.pre || '', suf = el.dataset.suf || '', t0 = performance.now();
