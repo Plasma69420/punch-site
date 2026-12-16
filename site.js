@@ -35,9 +35,9 @@ document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove'
   c.style.setProperty('--my', e.clientY - r.top + 'px');
 }));
 
-// Velor live server stats
+// HanzoCheats live server stats
 const vOn = document.getElementById('vOn');
-if (vOn) fetch('https://discord.com/api/v9/invites/getvelor?with_counts=true').then(r => r.json()).then(d => {
+if (vOn) fetch('https://discord.com/api/v9/invites/hanzocheats?with_counts=true').then(r => r.json()).then(d => {
   if (!d.guild) return;
   const f = n => n.toLocaleString();
   vOn.textContent = f(d.approximate_presence_count) + ' Online';
@@ -53,3 +53,9 @@ let si = 0;
 steps.forEach((s, i) => s.addEventListener('mouseenter', () => { si = i; light(); }));
 function light() { steps.forEach((s, i) => s.classList.toggle('on', i === si)); }
 if (steps.length) setInterval(() => { si = (si + 1) % steps.length; light(); }, 3200);
+
+// temporary notice: delete this block once regular updates resume
+const note = document.createElement('div');
+note.className = 'notice wrap';
+note.innerHTML = '<span class="dot"></span><p><b>Activity is low right now.</b> Between finals and a vacation, this site most likely won\'t be updated for around 2–3 weeks. Stay tuned.</p>';
+document.querySelector('body > nav').after(note);

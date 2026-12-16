@@ -293,3 +293,12 @@ footer .wrap{display:block}
 .l-help b{display:block;font-size:16px}
 .l-help small{color:var(--muted);font-size:13.5px}
 @media (max-width:900px){.l-doc{padding:6px 22px}.l-sec{grid-template-columns:1fr;gap:4px}}
+
+/* temporary notice + paused project */
+.notice{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;padding:12px 20px;border:1px solid rgba(250,204,21,.28);border-radius:14px;background:rgba(250,204,21,.06);font-size:13.5px;color:#d4d4d8}
+.notice b{color:#fff;font-weight:600}
+.notice .dot{flex:none;background:var(--star);box-shadow:0 0 10px var(--star)}
+.paused{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:30px 40px;margin-top:20px;border-style:dashed}
+.paused h3{font-size:20px;font-weight:600;letter-spacing:-.03em;margin:14px 0 6px}
+.paused p{color:var(--muted);font-size:14.5px}
+@media (max-width:900px){.paused{padding:26px}}
