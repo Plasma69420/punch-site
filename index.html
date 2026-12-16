@@ -8,12 +8,16 @@
 <meta property="og:title" content="Punch">
 <meta property="og:description" content="Independent developer and founder of HanzoCheats.">
 <meta name="theme-color" content="#08090a">
+<meta property="og:image" content="https://heyimpunch.xyz/img/og.png">
+<meta property="og:url" content="https://heyimpunch.xyz/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="extras.css">
 </head>
 <body>
 <div class="smoke"><i></i><i></i><i></i></div>
@@ -40,8 +44,15 @@
     <a class="btn white" href="#network">Explore my network <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
     <a class="btn dark" href="#about">About me</a>
   </div>
+  <div class="presence rv" id="presence">
+    <span class="pfp"><img class="pfpimg" src="https://cdn.discordapp.com/avatars/1495161901330464801/ce6d6024f799052199c8805ed01ec839.png?size=128" alt=""><i class="st pst"></i></span>
+    <div class="who2"><b id="pName">punch</b><small id="pLine">Live from Discord</small></div>
+    <button class="copy" id="pCopy">Copy tag</button>
+  </div>
   <div class="scroll rv">Scroll to explore<b></b></div>
 </header>
+
+<div class="marquee" aria-hidden="true"><div><span>C++</span><span>Reverse Engineering</span><span>Python</span><span>HanzoCheats</span><span>Java</span><span>Discord Bots</span><span>C#</span><span>Web Frontends</span><span>JavaScript</span><span>Backends</span><span>C++</span><span>Reverse Engineering</span><span>Python</span><span>HanzoCheats</span><span>Java</span><span>Discord Bots</span><span>C#</span><span>Web Frontends</span><span>JavaScript</span><span>Backends</span></div></div>
 
 <section class="wrap" id="about">
   <h2 class="rv">Independent developer.<br><span class="soft">Everything</span> built in-house.</h2>
@@ -163,6 +174,16 @@
   </div>
 </section>
 
+<section class="wrap" id="terminal">
+  <div class="center"><h2 class="rv">Or just <span class="soft">ask the</span> terminal.</h2><p class="sub rv">Type a command, or tap one below.</p></div>
+  <div class="card term rv">
+    <div class="term-bar"><i></i><i></i><i></i><span>punch@network: ~</span></div>
+    <div class="term-out" id="tOut" aria-live="polite"></div>
+    <label class="term-in">$<input id="tIn" autocomplete="off" spellcheck="false" placeholder="help"></label>
+    <div class="term-chips"><button>about</button><button>projects</button><button>stack</button><button>story</button><button>contact</button><button>clear</button></div>
+  </div>
+</section>
+
 <section class="wrap" id="vouches">
   <div class="center">
     <h2 class="rv">Client feedback,<br>verified on Discord.</h2>
@@ -176,6 +197,11 @@
     <div class="card rev rv"><div class="top"><span class="stars">★★★★★</span><span class="ver">✓ Verified</span></div><q>+rep bhought boosts and nitro</q><div class="who"><span class="av">P</span><div><b>pxpi</b><small>@pxpi · Boosts and nitro</small></div></div></div>
     <div class="card rev rv"><div class="top"><span class="stars">★★★★★</span><span class="ver">✓ Verified</span></div><q>Working with Punch was an absolute pleasure, everything was delivered fast af and exactly how I wanted it.</q><div class="who"><span class="av">C</span><div><b>clxpz</b><small>@clxpz · Dashboard, a tuff one</small></div></div></div>
   </div>
+</section>
+
+<section class="wrap" id="faq">
+  <div class="center"><h2 class="rv">Questions, <span class="soft">answered.</span></h2></div>
+  <div class="faq"><details class="card rv"><summary>Who is Punch?</summary><p>An independent, self-taught developer and founder. I build frontends, backends, bots and tools, and run my own projects. The longer version is in <a href="story.html">the story</a>.</p></details><details class="card rv"><summary>What is HanzoCheats?</summary><p>My main project right now: a storefront for premium game tools. It lives at <a href="https://hanzocheats.org" target="_blank" rel="noopener">hanzocheats.org</a>.</p></details><details class="card rv"><summary>What happened to StriveCheats?</summary><p>It rebranded to Hanzo. Anyone still using the old name is not me.</p></details><details class="card rv"><summary>Where did Larp Hub go?</summary><p>It is taking a break while I refresh it. It will be back.</p></details><details class="card rv"><summary>Do you take custom work?</summary><p>Discord bots, websites and tools, with scope, price and delivery time agreed on Discord before anything starts. See the <a href="terms.html">terms</a> and <a href="refunds.html">refund policy</a>. Replies may be slow during the current break.</p></details><details class="card rv"><summary>How do I reach you?</summary><p>Through the <a href="https://discord.gg/hanzocheats" target="_blank" rel="noopener">Discord server</a>.</p></details></div>
 </section>
 
 <section class="wrap" id="contact">
@@ -215,5 +241,6 @@
 </footer>
 
 <script src="site.js"></script>
+<script src="extras.js"></script>
 </body>
 </html>
