@@ -44,7 +44,7 @@ addEventListener('scroll', onScroll, { passive: true }); onScroll();
 /* command palette (Ctrl+K) which doubles as the mobile menu */
 const items = [
   ['Home', home ? '#top' : 'index.html', 'page'], ['About me', to('about'), 'section'], ['Network', to('network'), 'section'],
-  ['The full story', 'story.html', 'page'], ['Stack', to('stack'), 'section'], ['Terminal', to('terminal'), 'section'],
+  ['Projects', 'projects.html', 'page'], ['Updates', 'updates.html', 'page'], ['Links', 'links.html', 'page'], ['The full story', 'story.html', 'page'], ['Stack', to('stack'), 'section'], ['Terminal', to('terminal'), 'section'],
   ['Feedback', to('vouches'), 'section'], ['FAQ', to('faq'), 'section'], ['HanzoCheats', 'https://hanzocheats.org', 'link'],
   ['Join the Discord', 'https://discord.gg/hanzocheats', 'link'], ['Terms', 'terms.html', 'legal'], ['Privacy', 'privacy.html', 'legal'], ['Refunds', 'refunds.html', 'legal']
 ];
@@ -119,6 +119,13 @@ if (out) {
   document.querySelectorAll('.term-chips button').forEach(b => b.onclick = () => run(b.textContent));
   run('help');
 }
+
+/* project filter tabs */
+const filters = document.querySelectorAll('.filters button');
+filters.forEach(b => b.onclick = () => {
+  filters.forEach(o => o.setAttribute('aria-pressed', o === b));
+  document.querySelectorAll('.pitem').forEach(p => { p.hidden = b.dataset.f !== 'all' && p.dataset.kind !== b.dataset.f; if (!p.hidden) p.classList.add('in'); });
+});
 
 /* music: never autoplays */
 const player = el('div', 'player', '<button aria-label="Play music">▶</button><span class="eq"><i></i><i></i><i></i></span><span>Music</span><input type="range" min="0" max="1" step="0.05" value="0.35" aria-label="Volume">');
